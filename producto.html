@@ -60,12 +60,16 @@
       overflow: hidden;
     }
 
-    .product-media-frame img {
-      width: 100% !important;
-      height: 100% !important;
-      object-fit: cover !important;
-      border-radius: 0;
-    }
+    
+.product-media-frame img {
+    width: 100% !important;
+    height: 100% !important;
+    object-fit: contain !important;
+    object-position: center center;
+    display: block;
+    border-radius: 0;
+}
+
 
     .product-thumbs {
       display: flex;

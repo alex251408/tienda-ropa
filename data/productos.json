@@ -139,14 +139,14 @@
   "precioAnterior": null,
   "descripcion": "Polo básico de cuello en V confeccionado en algodón pima, suave y cómodo para el uso diario. Su corte en V estiliza el cuello y combina con looks casuales o minimalistas.",
   "tallasDisponibles": ["S", "M", "L", "XL"],
-  "coloresDisponibles": ["Negro", "Blanco", "Azul", "Verde", "Guinda", "Melange", "Beige", "Azul marino"],
+  "coloresDisponibles": ["Negro", "Blanco", "Azul", "Verde",  "Melange", "Beige", "Azul marino"],
   "imagenPrincipal": "img/productos/cuello v-azul.jpg",
   "imagenesPorColor": {
     "Negro": "img/productos/cuello v-negro.jpg",
     "Blanco": "img/productos/cuello v-blanco.jpg",
     "Azul": "img/productos/cuello v-azul.jpg",
     "Verde": "img/productos/cuello v-verde.jpg",
-    "Guinda": "img/productos/cuello v-guinda.jpg",
+   
     "Melange": "img/productos/cuello v-melange.jpg",
     "Beige": "img/productos/cuello v-beige.jpg",
     "Azul marino": "img/productos/cuello v-azul marino.jpg"
@@ -163,13 +163,13 @@
   "precioAnterior": null,
   "descripcion": "Polo básico de cuello en V confeccionado en algodón pima, suave y cómodo para el uso diario. Su corte en V estiliza el cuello y combina con looks casuales o minimalistas.",
   "tallasDisponibles": ["S", "M", "L", "XL"],
-  "coloresDisponibles": ["Negro", "Blanco", "Verde", "Guinda", "Melange", "Beige", "Azul marino"],
+  "coloresDisponibles": ["Negro", "Blanco", "Verde", "Melange", "Beige", "Azul marino"],
   "imagenPrincipal": "img/productos/cuello v larga-negro.jpg",
   "imagenesPorColor": {
 "Negro": "img/productos/cuello v larga-negro.jpg",
 "Blanco": "img/productos/cuello v larga-blanco.jpg",
 "Verde": "img/productos/cuello v larga-verde.jpg",
-"Guinda": "img/productos/cuello v larga-guinda.jpg",
+
 "Melange": "img/productos/cuello v larga-melange.jpg",
 "Beige": "img/productos/cuello v larga-beige.jpg",
 "Azul marino": "img/productos/cuello v larga-azul marino.jpg"
